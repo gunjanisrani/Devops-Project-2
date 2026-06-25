@@ -18,3 +18,9 @@ This project is created to practice Git version control.
 ## License
 
 MIT License
+
+## Features
+
+- Git repository
+- GitHub integration
+- Version control
