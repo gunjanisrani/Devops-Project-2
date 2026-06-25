@@ -24,3 +24,10 @@ MIT License
 - Git repository
 - GitHub integration
 - Version control
+
+## Git Commands Used
+
+- git init
+- git add
+- git commit
+- git push
