@@ -35,3 +35,7 @@ MIT License
 ## Author
 
 Gunjan Israni
+
+## Conclusion
+
+This project demonstrates a complete Git workflow using multiple commits.
