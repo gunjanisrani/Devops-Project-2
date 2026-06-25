@@ -31,3 +31,7 @@ MIT License
 - git add
 - git commit
 - git push
+
+## Author
+
+Gunjan Israni
